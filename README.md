@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Sultan — aka **Scoroo**
+# 👋 Hi, I'm Sultan — aka **scoroo**
 🎮 Modder • 🖥️ Server Architect • 🇴🇲 Proud Omani Creator
 
 ---
