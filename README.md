@@ -22,6 +22,16 @@ I build immersive, culturally authentic mods for **BeamNG.drive** and **DayZ**, 
 
 ---
 
+## 🏁 SCOROO LAB — Official Downloads
+
+[**Visit the SCOROO LAB download center**](https://scoroo-download-center.windyglobe32.chatgpt.site/)
+
+Browse our cars, tracks and tools. Follow our Instagram account **@scoroo.lab** and request your individual download code by DM. Use the code on the computer where you want to install the file.
+
+لتحميل برامجنا وسياراتنا وحلباتنا، تابع حساب سكورو لاب على إنستجرام واطلب رمز تنزيل خاصًا بالمنتج، ثم أدخله في الموقع من الكمبيوتر.
+
+---
+
 ## 📌 Featured Projects
 
 ### 🇴🇲 Oman License Plate Mod for BeamNG
