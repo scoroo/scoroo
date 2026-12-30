@@ -32,6 +32,27 @@ Browse our cars, tracks and tools. Follow our Instagram account **@scoroo.lab** 
 
 ---
 
+### Current download catalog
+
+The download center keeps the available packages and their personal download-code process in one place.
+
+| Product | Catalog version |
+|---|---|
+| Nissan 370Z #737 | v1.0 |
+| SCOROO Livery Studio | v1.0.2 |
+| SCOROO Camera Studio | v0.3.0 Beta |
+| Discord PitLink | v0.1.7 |
+| WhatsApp PitLink | v0.1.1 |
+| SCOROO Drone Show Studio | v0.2.0 |
+| SCOROO Drone Show (CSP) | v0.2.1 Preview |
+| Oman License Plate Mod | v2.0 |
+
+`SCOROO Drift Studio`, `Twin Drift Track Studio` and `Muscat Drift Arena` remain listed as coming soon. Internal testing builds are not part of the public download catalog.
+
+الإصدارات المعروضة أعلاه هي المتاحة في مركز التنزيل، أما إصدارات التجربة الداخلية فلا تدخل ضمن قائمة التنزيل العامة.
+
+---
+
 ## 📌 Featured Projects
 
 ### 🇴🇲 Oman License Plate Mod for BeamNG
